@@ -1,0 +1,24 @@
+{
+  "name": "20260912-firebase-tutorial",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Code for Firebase tutorial based on https://firebase.google.com/codelabs/firebase-get-to-know-web",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack",
+    "serve": "npx webpack serve"
+  },
+  "author": "Arif",
+  "license": "ISC",
+  "dependencies": {
+    "firebase": "^10.14.1",
+    "firebaseui": "^6.1.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.109.2",
+    "webpack-cli": "^7.2.2",
+    "webpack-dev-server": "^6.0.0"
+  }
+}
